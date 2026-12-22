@@ -1,0 +1,7 @@
+.git
+.assetsignore
+wrangler.jsonc
+.firebaserc
+firebase.json
+storage.rules
+node_modules
